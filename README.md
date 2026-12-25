@@ -4,7 +4,9 @@ I'm happy you're here. I'm a Computer Science and Statistics student at Duke Uni
 I enjoy figuring out how things work, especially when it involves investigating messy data, uncovering patterns, or building something useful from scratch.
 
 **Languages**: Python, SQL, R, Java, C
+
 **Libraries**: pandas, NumPy, scikit-learn, PyTorch, tidyverse
+
 **Tools**: DuckDB, Power BI, Git
 
 A few things I've built:
