@@ -14,5 +14,3 @@ A few things I've built:
 Currently open to Summer 2027 internship opportunities.
 
 Outside of coding, I enjoy spending time with my cat Mittens, trying new iced latte flavors, crafting, and being outdoors.
-
-🌟 My [[Portfolio]][] and [[LinkedIn]][]
