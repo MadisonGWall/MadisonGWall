@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Madison
+I'm happy you're here. I'm a Computer Science and Statistics student at Duke University (Class of 2028).
 
-<!--
-**MadisonGWall/MadisonGWall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy figuring out how things work, especially when it involves investigating messy data, uncovering patterns, or building something useful from scratch.
 
-Here are some ideas to get you started:
+**Languages**: Python, SQL, R, Java, C
+**Libraries**: pandas, NumPy, scikit-learn, PyTorch, tidyverse
+**Tools**: DuckDB, Power BI, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A few things I've built:
+- A customer journey analysis across 20.7 million e-commerce events.
+- A reproducible vaccination data pipeline with automated validation and CI.
+- A multimodal retrieval system for dermatology education.
+Currently open to Summer 2027 internship opportunities.
+
+Outside of coding, I enjoy spending time with my cat Mittens, trying new iced latte flavors, crafting, and being outdoors.
+
+🌟 My [[Portfolio]][] and [[LinkedIn]][]
