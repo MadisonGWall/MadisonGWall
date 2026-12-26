@@ -13,8 +13,9 @@ A few things I've built:
 - A customer journey analysis across 20.7 million e-commerce events.
 - A reproducible vaccination data pipeline with automated validation and CI.
 - A multimodal retrieval system for dermatology education.
-Currently open to Summer 2027 internship opportunities.
 
 Outside of coding, I enjoy spending time with my cat Mittens, trying new iced latte flavors, crafting, and being outdoors.
+
+Currently open to Summer 2027 internship opportunities.
 
 My portfolio: https://madison-portfolio-sepia.vercel.app/
